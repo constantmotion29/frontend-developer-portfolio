@@ -19,10 +19,10 @@ function Contact() {
 
         <p className="mt-6 max-w-2xl leading-relaxed text-text-secondary">
           I'm interested in connecting with teams building thoughtful digital
-          experiences, accessible interfaces, and modern web applications. I'm
-          particularly interested in front-end engineering, UI development, and
-          design systems. If you're working on these kinds of experiences, I'd
-          love to hear from you.
+          experiences, accessible interfaces, and well-crafted web
+          applications. I'm particularly interested in front-end engineering,
+          UI development, and design systems. If you're working on these kinds
+          of experiences, I'd love to hear from you.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-4">

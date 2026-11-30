@@ -1,8 +1,10 @@
+
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
 const technologies = [
   "React",
+  "TypeScript",
   "JavaScript",
   "Vite",
   "Custom CSS",
@@ -55,7 +57,7 @@ function TheVideoCryptCaseStudy() {
 
     if (descriptionTag) {
       descriptionTag.content =
-        "Explore The Video Crypt, a horror movie rental application built with React, Vite, Express, and accessible UI patterns. See the design, architecture, integrations, and testing behind the project.";
+        "Explore The Video Crypt, a horror movie rental application built with React, TypeScript, Vite, and Express. Discover the architecture, API integration, runtime validation, accessibility, and testing behind the project.";
     }
 
     return () => {
@@ -95,7 +97,7 @@ function TheVideoCryptCaseStudy() {
 
           <div className="mt-12 max-w-4xl">
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.25em] text-accent">
-              Personal Learning Project | React
+              Personal Learning Project | React & TypeScript
             </p>
 
             <h1 className="text-4xl font-bold tracking-tight text-text-primary sm:text-5xl lg:text-6xl">
@@ -113,7 +115,10 @@ function TheVideoCryptCaseStudy() {
               by building something of my own rather than following a predefined
               tutorial. What started as an experiment grew into a storefront
               with a searchable movie catalog, external movie data, and an
-              interactive reservation experience.
+              interactive reservation experience. As the application evolved, I
+              also migrated the frontend from JavaScript to TypeScript to
+              introduce stronger type checking and improve confidence in the
+              application's data and component structure.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-5 text-sm font-medium">
@@ -289,7 +294,7 @@ function TheVideoCryptCaseStudy() {
               Focus
             </p>
             <p className="mt-2 font-medium text-text-primary">
-              React exploration | Hands-on development
+              React & TypeScript | Front-End Development
             </p>
           </div>
 
@@ -298,7 +303,7 @@ function TheVideoCryptCaseStudy() {
               Technologies
             </p>
             <p className="mt-2 font-medium text-text-primary">
-              React · JavaScript · Express
+              React · TypeScript · Express
             </p>
           </div>
 
@@ -366,7 +371,7 @@ function TheVideoCryptCaseStudy() {
           <CaseStudySection
             id="architecture"
             eyebrow="03 / Development"
-            title="Getting the application organized"
+            title="Organizing and strengthening the application"
           >
             <p>
               When I started, I was still getting comfortable with React. My
@@ -385,8 +390,23 @@ function TheVideoCryptCaseStudy() {
             </p>
 
             <p>
+              As the application grew, I decided to migrate the frontend from
+              JavaScript to TypeScript. This gave me an opportunity to learn how
+              static typing could improve the structure of a React application
+              while making its data and component contracts more explicit.
+            </p>
+
+            <p>
+              I introduced types for application data, API responses, component
+              props, and custom hooks. I also enabled strict TypeScript compiler
+              settings, including checks for implicit any types and unused
+              variables. Running the compiler independently of the production
+              build gave me another way to catch issues during development.
+            </p>
+
+            <p>
               I also separated the Express backend from the React application.
-              The front end is responsible for rendering the interface and
+              The frontend is responsible for rendering the interface and
               handling user interactions, while the backend manages API requests
               and communication with TMDB. This kept the external data
               integration separate from the parts of the application users
@@ -397,7 +417,7 @@ function TheVideoCryptCaseStudy() {
           <CaseStudySection
             id="integration"
             eyebrow="04 / API integration"
-            title="Connecting to movie data"
+            title="Connecting to and validating movie data"
           >
             <p>
               I wanted the catalog to do more than display a collection of
@@ -422,6 +442,23 @@ function TheVideoCryptCaseStudy() {
               the catalog to load even when certification data is unavailable.
               Working through these details gave me a better understanding of
               handling external API dependencies.
+            </p>
+
+            <p>
+              During the TypeScript migration, I paid particular attention to
+              the boundary between the application and external data. TypeScript
+              can check how data is used after it has been typed, but it cannot
+              guarantee that an API response actually matches an expected
+              structure at runtime.
+            </p>
+
+            <p>
+              To address that, I made the API fetching function return unknown
+              data and added custom type guards to validate the movie catalog
+              and movie details responses. The application only treats those
+              responses as typed data after they pass validation. Invalid
+              responses produce errors rather than being accepted through
+              unchecked type assertions.
             </p>
           </CaseStudySection>
 
@@ -487,7 +524,7 @@ function TheVideoCryptCaseStudy() {
           <CaseStudySection
             id="testing"
             eyebrow="07 / Testing"
-            title="Adding automated tests"
+            title="Testing application behavior and data"
           >
             <p>
               Testing was another area I wanted to explore as part of this
@@ -497,7 +534,7 @@ function TheVideoCryptCaseStudy() {
             </p>
 
             <p>
-              I used Vitest and React Testing Library to test front-end
+              I used Vitest and React Testing Library to test frontend
               components and hooks. I also added tests for the Express routes
               and TMDB integration. Along the way, I set up Storybook to develop
               and test components independently, including browser-based
@@ -505,11 +542,27 @@ function TheVideoCryptCaseStudy() {
             </p>
 
             <p>
-              Across the application, backend, and Storybook projects, I now
-              have 94 automated tests passing. Working through this process
-              helped me become more familiar with writing tests, checking
-              application behavior, and catching issues beyond what I could see
-              by manually clicking through the application.
+              As part of the TypeScript migration, I added tests for the custom
+              type guards responsible for validating API data. These cover
+              valid and invalid movie objects, catalog entries, catalog arrays,
+              and movie details, including missing properties, nullable values,
+              and invalid data types.
+            </p>
+
+            <p>
+              I also added an independent TypeScript compiler check to the
+              project's verification process. Running the compiler alongside
+              the automated test suite and production build helps catch both
+              type errors and behavioral issues.
+            </p>
+
+            <p>
+              Across the application, backend, and Storybook projects, the
+              automated test suite covers components, hooks, API behavior, and
+              runtime data validation. Working through this process helped me
+              become more familiar with writing tests, checking application
+              behavior, and catching issues beyond what I could see by manually
+              clicking through the application.
             </p>
           </CaseStudySection>
 
@@ -527,6 +580,22 @@ function TheVideoCryptCaseStudy() {
             </p>
 
             <p>
+              Migrating the frontend to TypeScript introduced another layer of
+              learning. I worked through typing component props, application
+              data, asynchronous functions, and React state, as well as using
+              generics and type guards to describe and validate data more
+              precisely.
+            </p>
+
+            <p>
+              One of the more useful lessons was understanding the difference
+              between compile-time type checking and runtime validation.
+              Declaring a type doesn't validate data received from an API, so
+              I had to account for that boundary explicitly rather than assume
+              external data was safe to use.
+            </p>
+
+            <p>
               There was plenty of trial and error along the way. I spent time
               reading documentation, experimenting with different approaches,
               and working through problems as they came up. Each new feature
@@ -536,8 +605,9 @@ function TheVideoCryptCaseStudy() {
             <p>
               What started as a way to learn React turned into a deployed
               application with its own backend, external movie data,
-              reservations, and automated tests. Getting all of those pieces
-              working together was easily the most rewarding part.
+              reservations, runtime validation, and automated tests. Getting
+              all of those pieces working together was easily the most
+              rewarding part.
             </p>
           </CaseStudySection>
 

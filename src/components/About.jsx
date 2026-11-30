@@ -52,10 +52,10 @@ function About() {
 
             <p>
               My independent projects have expanded my work into modern React
-              application development, including component architecture, API
-              integration, and automated testing. I'm continuing to build on
-              that experience with a focus on UI engineering, design systems,
-              and accessible front-end development.
+              and TypeScript development, including component architecture,
+              API integration, runtime data validation, and automated testing.
+              I'm continuing to develop these skills with a focus on UI
+              engineering, design systems, and accessible front-end development.
             </p>
           </div>
         </div>

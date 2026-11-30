@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 function FeaturedWork() {
   const technologies = [
     "React",
+    "TypeScript",
     "JavaScript",
     "Vite",
     "Tailwind CSS",
@@ -66,11 +67,11 @@ function FeaturedWork() {
               <p className="mt-4 leading-relaxed text-text-secondary">
                 A personal learning project inspired by the video stores I
                 visited growing up. I built this fictional horror movie rental
-                storefront as a hands-on opportunity to explore React and learn
-                more about building interactive web applications. Along the way,
-                I practiced component-based development, API integration,
-                application state, accessible interactions, and automated
-                testing.
+                storefront as a hands-on opportunity to explore React and
+                TypeScript application development. Along the way, I practiced
+                component architecture, API integration, application state
+                management, runtime data validation, accessible interactions,
+                and automated testing.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2">

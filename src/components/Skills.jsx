@@ -8,6 +8,7 @@ function Skills() {
         "HTML5",
         "CSS3 / Sass",
         "JavaScript (ES6+)",
+        "TypeScript",
         "React",
         "jQuery",
         "Tailwind CSS",
@@ -53,6 +54,7 @@ function Skills() {
         "Node.js",
         "Express",
         "REST APIs",
+        "Runtime Data Validation",
         "PHP",
         "MySQL",
         "Microsoft SQL Server",
@@ -99,7 +101,7 @@ function Skills() {
 
         <p className="mt-4 max-w-2xl leading-relaxed text-text-secondary">
           A combination of professional development experience and modern
-          application tools used in independent projects.
+          technologies explored through independent projects.
         </p>
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

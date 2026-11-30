@@ -1,6 +1,7 @@
 function Hero() {
   const technologies = [
     "JavaScript",
+    "TypeScript",
     "React",
     "Tailwind CSS",
     "Accessibility",
@@ -28,8 +29,9 @@ function Hero() {
 
       <p className="mt-8 max-w-2xl text-lg leading-relaxed text-text-secondary">
         I've spent eight years building and maintaining websites and web
-        applications. I enjoy bringing designs to life through code, creating
-        responsive interfaces and reusable components that work well for
+        applications, with a focus on front-end implementation, reusable
+        components, and accessible user experiences. I enjoy translating
+        design concepts into responsive interfaces that work well for
         everyone.
       </p>
 
