@@ -36,8 +36,8 @@ function FeaturedWork() {
           </h2>
 
           <p className="mt-4 max-w-2xl leading-relaxed text-text-secondary">
-            A selection of personal work exploring front-end development, UI
-            implementation, and accessible web experiences.
+            Selected projects demonstrating front-end development, UI
+            engineering, component architecture, and accessible web experiences.
           </p>
         </div>
 
@@ -57,7 +57,7 @@ function FeaturedWork() {
             {/* Project Details */}
             <div className="flex flex-col justify-center p-6 sm:p-10">
               <p className="text-sm font-medium text-accent">
-                Personal Learning Project
+                Independent Project
               </p>
 
               <h3 className="mt-3 text-2xl font-bold text-text-primary">
@@ -65,11 +65,10 @@ function FeaturedWork() {
               </h3>
 
               <p className="mt-4 leading-relaxed text-text-secondary">
-                A personal learning project inspired by the video stores I
-                visited growing up. I built this fictional horror movie rental
-                storefront as a hands-on opportunity to explore React and
-                TypeScript application development. Along the way, I practiced
-                component architecture, API integration, application state
+                A fictional horror movie rental storefront inspired by the video
+                stores I visited growing up. Independently developed with React,
+                TypeScript, and Express, the application brings together a movie
+                discovery experience, API integration, application state
                 management, runtime data validation, accessible interactions,
                 and automated testing.
               </p>

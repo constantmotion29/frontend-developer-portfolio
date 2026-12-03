@@ -18,11 +18,12 @@ function Contact() {
         </h2>
 
         <p className="mt-6 max-w-2xl leading-relaxed text-text-secondary">
-          I'm interested in connecting with teams building thoughtful digital
-          experiences, accessible interfaces, and well-crafted web
-          applications. I'm particularly interested in front-end engineering,
-          UI development, and design systems. If you're working on these kinds
-          of experiences, I'd love to hear from you.
+          I'm interested in opportunities to build and improve digital
+          experiences through front-end development, UI engineering, and
+          accessible interface design. I enjoy translating design concepts into
+          responsive, maintainable applications and developing reusable
+          components that create consistent user experiences. I'd love to
+          connect with teams doing thoughtful work in these areas.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-4">

@@ -8,11 +8,11 @@ function Skills() {
         "HTML5",
         "CSS3 / Sass",
         "JavaScript (ES6+)",
-        "TypeScript",
-        "React",
-        "jQuery",
-        "Tailwind CSS",
         "Responsive Development",
+        "jQuery",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
       ],
     },
     {
@@ -21,6 +21,7 @@ function Skills() {
         "Translating designs into consistent, accessible user experiences.",
       skills: [
         "Reusable UI Components",
+        "Component Architecture",
         "Design-to-Code Implementation",
         "Figma Dev Mode",
         "Storybook",
@@ -100,8 +101,10 @@ function Skills() {
         </h2>
 
         <p className="mt-4 max-w-2xl leading-relaxed text-text-secondary">
-          A combination of professional development experience and modern
-          technologies explored through independent projects.
+          My technical background spans professional web development, UI
+          engineering, CMS platforms, and application integration, complemented
+          by independent work with modern frontend technologies and testing
+          tools.
         </p>
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -110,9 +113,7 @@ function Skills() {
               key={group.title}
               className="rounded-xl border border-border bg-surface p-5 sm:p-6"
             >
-              <h3 className="font-semibold text-text-primary">
-                {group.title}
-              </h3>
+              <h3 className="font-semibold text-text-primary">{group.title}</h3>
 
               <p className="mt-2 text-sm leading-relaxed text-text-secondary">
                 {group.description}

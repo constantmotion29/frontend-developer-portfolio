@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
@@ -97,7 +96,7 @@ function TheVideoCryptCaseStudy() {
 
           <div className="mt-12 max-w-4xl">
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.25em] text-accent">
-              Personal Learning Project | React & TypeScript
+              Independent Project | React & TypeScript
             </p>
 
             <h1 className="text-4xl font-bold tracking-tight text-text-primary sm:text-5xl lg:text-6xl">
@@ -110,15 +109,14 @@ function TheVideoCryptCaseStudy() {
 
             <p className="mt-6 max-w-2xl leading-relaxed text-text-secondary">
               Inspired by the neighborhood video stores I used to visit almost
-              every Friday, The Video Crypt is a fictional horror rental shop I
-              created as a hands-on learning project. I wanted to explore React
-              by building something of my own rather than following a predefined
-              tutorial. What started as an experiment grew into a storefront
-              with a searchable movie catalog, external movie data, and an
-              interactive reservation experience. As the application evolved, I
-              also migrated the frontend from JavaScript to TypeScript to
-              introduce stronger type checking and improve confidence in the
-              application's data and component structure.
+              every Friday, The Video Crypt is a fictional horror movie rental
+              storefront I built independently. What started as an opportunity
+              to build something of my own grew into an application featuring a
+              searchable movie catalog, external movie data, and an interactive
+              reservation experience. I also migrated the frontend from
+              JavaScript to TypeScript to introduce stronger type checking and
+              improve confidence in the application's data and component
+              structure.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-5 text-sm font-medium">
@@ -285,7 +283,7 @@ function TheVideoCryptCaseStudy() {
               Project type
             </p>
             <p className="mt-2 font-medium text-text-primary">
-              Personal learning project
+              Independent application
             </p>
           </div>
 
@@ -327,10 +325,10 @@ function TheVideoCryptCaseStudy() {
             title="Why I built it"
           >
             <p>
-              I wanted to learn React, but I didn't want to spend my time
-              following tutorials and building the same examples everyone else
-              builds. I wanted a project I could make my own and actually enjoy
-              working on.
+              I wanted to build something with React, but I didn't want to spend
+              my time following tutorials and building the same examples
+              everyone else builds. I wanted a project I could make my own and
+              actually enjoy working on.
             </p>
 
             <p>
@@ -370,14 +368,15 @@ function TheVideoCryptCaseStudy() {
 
           <CaseStudySection
             id="architecture"
-            eyebrow="03 / Development"
+            eyebrow="03 / Application architecture"
             title="Organizing and strengthening the application"
           >
             <p>
-              When I started, I was still getting comfortable with React. My
-              first version had most of the application in App.jsx. That worked
-              at first, but as I added more features, the file became harder to
-              manage and changes started affecting more of the application.
+              As I added more features, I found that keeping most of the
+              application in App.jsx made the code increasingly difficult to
+              manage. Changes started affecting more of the application, so I
+              began reorganizing the frontend around reusable components and
+              more clearly separated responsibilities.
             </p>
 
             <p>
@@ -543,17 +542,17 @@ function TheVideoCryptCaseStudy() {
 
             <p>
               As part of the TypeScript migration, I added tests for the custom
-              type guards responsible for validating API data. These cover
-              valid and invalid movie objects, catalog entries, catalog arrays,
-              and movie details, including missing properties, nullable values,
-              and invalid data types.
+              type guards responsible for validating API data. These cover valid
+              and invalid movie objects, catalog entries, catalog arrays, and
+              movie details, including missing properties, nullable values, and
+              invalid data types.
             </p>
 
             <p>
               I also added an independent TypeScript compiler check to the
-              project's verification process. Running the compiler alongside
-              the automated test suite and production build helps catch both
-              type errors and behavioral issues.
+              project's verification process. Running the compiler alongside the
+              automated test suite and production build helps catch both type
+              errors and behavioral issues.
             </p>
 
             <p>
@@ -568,31 +567,22 @@ function TheVideoCryptCaseStudy() {
 
           <CaseStudySection
             id="learning"
-            eyebrow="08 / Along the way"
-            title="Learning by building"
+            eyebrow="08 / Development reflections"
+            title="What I learned along the way"
           >
             <p>
-              This project gave me a chance to bring together parts of web
-              development that I hadn't used in one application before. I got
-              more comfortable working with React components, props, state, and
-              hooks, while learning how to organize a larger application,
-              connect it to an API, and test different parts of it.
+              Building this project gave me experience bringing together
+              different parts of web development in one application. I became
+              more comfortable working with React, organizing application code,
+              integrating external services, and testing features across the
+              frontend and backend.
             </p>
 
             <p>
-              Migrating the frontend to TypeScript introduced another layer of
-              learning. I worked through typing component props, application
-              data, asynchronous functions, and React state, as well as using
-              generics and type guards to describe and validate data more
-              precisely.
-            </p>
-
-            <p>
-              One of the more useful lessons was understanding the difference
-              between compile-time type checking and runtime validation.
-              Declaring a type doesn't validate data received from an API, so
-              I had to account for that boundary explicitly rather than assume
-              external data was safe to use.
+              One of the most useful lessons was understanding where different
+              responsibilities belong. Separating components, application logic,
+              backend services, and runtime data validation made the application
+              easier to understand and maintain as it grew.
             </p>
 
             <p>
@@ -603,11 +593,10 @@ function TheVideoCryptCaseStudy() {
             </p>
 
             <p>
-              What started as a way to learn React turned into a deployed
-              application with its own backend, external movie data,
-              reservations, runtime validation, and automated tests. Getting
-              all of those pieces working together was easily the most
-              rewarding part.
+              What started as a way to build something with React turned into a
+              deployed application with its own backend, external movie data,
+              reservations, and automated tests. Getting all of those pieces
+              working together was easily the most rewarding part.
             </p>
           </CaseStudySection>
 
@@ -623,9 +612,10 @@ function TheVideoCryptCaseStudy() {
             </p>
 
             <p>
-              For now, I'm happy with how far it has come. It's been a great way
-              to learn by doing, try out new tools, and build something that
-              feels like my own.
+              The project has grown into a working application that brings
+              together the interface, backend integration, reservation
+              functionality, and testing. I'd like to continue expanding the
+              experience as I explore additional ideas for the storefront.
             </p>
           </CaseStudySection>
         </div>

@@ -37,25 +37,26 @@ function About() {
             <p>
               I'm a web developer with eight years of professional experience
               building and maintaining websites and applications across higher
-              education and e-commerce. I've worked across the development
-              process, from front-end implementation and backend integrations
-              to CMS development and workflow automation.
+              education and e-commerce. My background spans front-end
+              development, backend integrations, CMS development, and workflow
+              automation.
             </p>
 
             <p>
-              I enjoy turning design concepts into responsive, accessible
-              interfaces and building reusable components that make digital
-              experiences more consistent. I'm particularly interested in the
+              I enjoy translating design concepts into responsive, accessible
+              interfaces and developing reusable components that create
+              consistent digital experiences. I'm particularly interested in the
               details that make interfaces intuitive, maintainable, and
               inclusive.
             </p>
 
             <p>
-              My independent projects have expanded my work into modern React
-              and TypeScript development, including component architecture,
-              API integration, runtime data validation, and automated testing.
-              I'm continuing to develop these skills with a focus on UI
-              engineering, design systems, and accessible front-end development.
+              Through independently developed projects, I've applied my
+              experience to modern React and TypeScript applications, working
+              with component architecture, API integration, runtime data
+              validation, and automated testing. I'm continuing to deepen my
+              skills in modern front-end development, with a focus on UI
+              engineering, design systems, and accessible web experiences.
             </p>
           </div>
         </div>

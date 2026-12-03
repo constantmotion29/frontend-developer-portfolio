@@ -1,11 +1,11 @@
 function Hero() {
   const technologies = [
     "JavaScript",
-    "TypeScript",
     "React",
-    "Tailwind CSS",
+    "TypeScript",
+    "HTML & CSS",
+    "CMS Development",
     "Accessibility",
-    "Component Development",
   ];
 
   return (
@@ -28,11 +28,11 @@ function Hero() {
       </h1>
 
       <p className="mt-8 max-w-2xl text-lg leading-relaxed text-text-secondary">
-        I've spent eight years building and maintaining websites and web
-        applications, with a focus on front-end implementation, reusable
-        components, and accessible user experiences. I enjoy translating
-        design concepts into responsive interfaces that work well for
-        everyone.
+        I have eight years of professional experience building and maintaining
+        websites and web applications across higher education and e-commerce. My
+        work focuses on front-end implementation, reusable components, and
+        accessible web experiences. I enjoy translating design concepts into
+        responsive, maintainable interfaces that work well for everyone.
       </p>
 
       <div className="mt-10 flex flex-wrap gap-4">
